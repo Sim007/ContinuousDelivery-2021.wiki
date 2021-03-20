@@ -9,6 +9,9 @@ Develop and operate  IT solution (software + infrastructure) for end users in sp
 * Process
 * Product
 
+### Why What and How
+
+
 ## Starting point
 
 ## Strong beliefs
