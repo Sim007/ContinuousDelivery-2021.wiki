@@ -35,4 +35,5 @@ Develop and operate  IT solution (software + infrastructure) for end users in sp
 * Enterprise: No silos - DevOps
 * Think big, act small
 * Start with production in mind
-*
+* Continuous everything
+* Learn every day
