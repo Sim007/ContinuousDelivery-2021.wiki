@@ -21,6 +21,9 @@ Develop and operate  IT solution (software + infrastructure) for end users in sp
 * People and problems are unique
 * Details are important
 * Solution = software + infrastructure
+* Fast changing world
+* Software are not made for long term (>5 year)
+* security by design
 
 ## Mindset
 * Change is only constant factor
