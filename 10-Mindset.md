@@ -1,10 +1,13 @@
 # Mindset
 
 ## Scope
-Aspects
-People
-Process
-Product
+Develop and operate  IT solution (software + infrastructure) for end users in specific domain.
+(maatwerk software)
+
+### Aspects
+* People
+* Process
+* Product
 
 ## Starting point
 
@@ -14,6 +17,7 @@ Product
 * More process and standarization won't make you better
 * People and problems are unique
 * Details are important
+* Solution = software + infrastructure
 
 ## Mindset
 * Change is only constant factor
@@ -24,3 +28,5 @@ Product
 * Lean
 * Enterprise: No silos - DevOps
 * Think big, act small
+* Start with production in mind
+*
