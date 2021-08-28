@@ -13,9 +13,9 @@ Customer first
 Production first 
 Based on change and speed  
 
-## Notes
+## Structure
 
 People | Process | Product
 Model
-Model - onderwerpen
+Model - topics
 
