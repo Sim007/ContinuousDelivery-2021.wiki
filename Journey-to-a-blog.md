@@ -4,11 +4,14 @@
 What to solve
 
 ## Way of thinking
-Continous everything
-Think big, act small
+Continous everything 
+Agile   
+Think big, act small  
+MVP model
 
-Costomer first
-Based on change and speed
+Customer first 
+Production first 
+Based on change and speed  
 
 ## Notes
 
