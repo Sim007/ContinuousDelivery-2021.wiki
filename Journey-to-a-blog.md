@@ -15,7 +15,13 @@ Based on change and speed
 
 ## Structure
 
-People | Process | Product
-Model
-Model - topics
+People | Process | Product  
+
+### Model Software Delivery
+Client - Software Delivery - Present
+##### Software Delivery - topics
+- CI/CD
+- Container
+- Container Platform
+
 
