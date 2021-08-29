@@ -7,6 +7,7 @@ Present a way of working to deliver quality bespoke  software fast.
 DevOps engineers, Leads
 
 ## Way of thinking
+A way of working starts with a way of thinking.
 Continous everything 
 Agile   
 Think big, act small  
@@ -17,12 +18,13 @@ MVP model
 - Based on change and speed
 - Automated  
 
-## Structure
-
+## Model
+Perspective 
 People | Process | Product  
 
-### Model Software Delivery
-Client - Software Delivery - Present
+### Software Delivery
+Client - Software Delivery - Product
+
 ##### Software Delivery - topics
 - CI/CD / CD pipeline
 - Container
