@@ -34,7 +34,7 @@ Client - Software Delivery - Product
 - Version Management
 - Agile
 
-### Key take aways:
+## Key take aways
 
 
 
