@@ -1,4 +1,4 @@
-# Agile Software Delivery
+# Agile Software Delivery - (the) way to go
 
 ## Why this blog?
 Present a way of working to deliver quality bespoke  software fast.
