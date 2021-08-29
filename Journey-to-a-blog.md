@@ -18,14 +18,15 @@ MVP model
 - Based on change and speed
 - Automated  
 
-## Model
-Perspective 
+## Model for Software Delivery
+
+### Perspectives 
 People | Process | Product  
 
-### Software Delivery
+### Figure
 Client - Software Delivery - Product
 
-##### Software Delivery - topics
+### Topics
 - CI/CD / CD pipeline
 - Container
 - Container Platform
@@ -33,7 +34,7 @@ Client - Software Delivery - Product
 - Version Management
 - Agile
 
-Key take aways:
+### Key take aways:
 
 
 
