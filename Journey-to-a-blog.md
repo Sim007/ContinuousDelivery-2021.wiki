@@ -8,10 +8,9 @@ DevOps engineers, Leads
 
 ## Way of thinking
 A way of working starts with a way of thinking.
-Continous everything 
-Agile   
-Think big, act small  
-MVP model
+* Continous everything 
+* Agile   
+* Think big, act small (MVP model)
 
 - Customer first 
 - Production first 
