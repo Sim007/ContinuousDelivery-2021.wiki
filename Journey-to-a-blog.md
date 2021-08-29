@@ -4,7 +4,7 @@
 Present a way of working to deliver quality bespoke  software fast.
 
 ## For whom
-DevOps egineers, Leads
+DevOps engineers, Leads
 
 ## Way of thinking
 Continous everything 
