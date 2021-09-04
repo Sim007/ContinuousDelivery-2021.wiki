@@ -6,23 +6,20 @@ Present a way of working to deliver quality bespoke  software fast.
 ## For whom
 DevOps engineers, Leads
 
-## Way of thinking
-A way of working starts with a way of thinking.
-* Continous everything 
-* Agile   
-* Think big, act small (MVP model)
-
-- Customer first 
-- Production first 
-- Based on change and speed
-- Automated  
-
 ## Model for Software Delivery
 
-### Perspectives 
-People | Process | Product  
+- Customer first 
+- Done = Production 
+- Based on change and speed
 
-### Figure
+
+### Based on
+- Change
+- Automated
+- Speed 
+
+### Perspectives 
+People | Process | Product
 Client - Software Delivery - Product
 
 ### Topics
@@ -32,6 +29,13 @@ Client - Software Delivery - Product
 - DTAP model
 - Version Management
 - Agile
+
+
+### Way of working
+A way of working starts with a way of thinking.
+* Continous everything 
+* Think big, act small (MVP model)
+* Agile   
 
 ## Key take aways
 
