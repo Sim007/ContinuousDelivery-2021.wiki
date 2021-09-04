@@ -4,15 +4,18 @@
 Develop and operate  IT solution (software + infrastructure) for end users in specific domain.
 (maatwerk software)
 
-### Aspects
+### Angels (Invalshoeken)
 * People
 * Process
 * Product
 
-### Why What and How
+### Aspects
+* Why
+* What
+* How
 
 
-## Starting point
+## Starting points
 
 ## Strong beliefs
 * IT is here to help people
@@ -26,7 +29,7 @@ Develop and operate  IT solution (software + infrastructure) for end users in sp
 * security by design
 
 ## Mindset
-* Change is only constant factor
+* Change is the only constant factor
 * Trust & Collaboration
 * Agile WoW
 * Process automated (everything) with people in control (CI/CD)
