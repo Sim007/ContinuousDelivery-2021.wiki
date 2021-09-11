@@ -4,14 +4,14 @@
 Present a way of working to deliver quality bespoke  software fast.
 
 ## For whom
+People in Software Delivery process with IT knowledge.
 DevOps engineers, Leads
 
 ## Model for Software Delivery
 
-- Customer first 
-- Done = Production 
-- Based on change and speed
-
+- Customer first
+- Added vslue
+- Done = Production
 
 ### Based on
 - Change
@@ -39,5 +39,12 @@ A way of working starts with a way of thinking.
 
 ## Key take aways
 
+Introduction
+Key take-aways
+The setting
+CI/CD and Containers
+Software Delivery model
+Showcase
+Conclusion
 
 
