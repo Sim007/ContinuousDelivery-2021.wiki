@@ -1,16 +1,16 @@
 # Agile Software Delivery - (the) way to go
 
-## Why this blog serie?
+## Why this blog?
 Present a way of working to deliver quality bespoke  software fast.
 
 ## For whom
 People in Software Delivery process with IT knowledge.
 DevOps engineers, Leads
 
-## Model for Software Delivery
+## Software Delivery model
 
 - Customer first
-- Added value
+- Added vslue
 - Done = Production
 
 ### Based on
@@ -20,35 +20,32 @@ DevOps engineers, Leads
 
 ### Perspectives 
 People | Process | Product
-
-Client --> Software Delivery -->Product  
+Client - Software Delivery - Product
 
 ### Topics
-- CI/CD
+- CI/CD / CD pipeline
 - Container
 - Container Platform
 - DTAP model
 - Version Management
 - Agile
 
-### Way of Working
+### Way of working
 * Continous Learning
 * Think big, act small (MVP model)
 * Agile   
 
-
 # Blog CI/CD and containers
 
-Content  
 - Introduction
 - Key take-aways
 - The setting
 - CI/CD and Containers
 - Software Delivery model
-- Showcase CI/CD
+- Showcase
 - Conclusion
 
-Focus: CI/CD action deploy and containers
-Showcase = Design CI/CD 
+Focus: deploy and containers
+Showcase - Design  
 
 
