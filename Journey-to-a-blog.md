@@ -1,6 +1,6 @@
 # Agile Software Delivery - (the) way to go
 
-## Why this blog?
+## Why this blog serie?
 Present a way of working to deliver quality bespoke  software fast.
 
 ## For whom
@@ -35,6 +35,7 @@ Client --> Software Delivery -->Product
 * Continous Learning
 * Think big, act small (MVP model)
 * Agile   
+
 
 # Blog CI/CD and containers
 
