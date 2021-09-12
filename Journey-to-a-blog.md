@@ -30,21 +30,22 @@ Client - Software Delivery - Product
 - Version Management
 - Agile
 
-
 ### Way of working
-A way of working starts with a way of thinking.
-* Continous everything 
+* Continous Learning
 * Think big, act small (MVP model)
 * Agile   
 
-## Key take aways
+#Blog CI/CD and containers
 
-Introduction
-Key take-aways
-The setting
-CI/CD and Containers
-Software Delivery model
-Showcase
-Conclusion
+- Introduction
+- Key take-aways
+-The setting
+- CI/CD and Containers
+- Software Delivery model
+- Showcase
+- Conclusion
+
+Focus: deploy and containers
+Showcase - Design  
 
 
