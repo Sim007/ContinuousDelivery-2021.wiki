@@ -36,8 +36,9 @@ Client --> Software Delivery -->Product
 * Think big, act small (MVP model)
 * Agile   
 
-#Blog CI/CD and containers
+# Blog CI/CD and containers
 
+Content  
 - Introduction
 - Key take-aways
 - The setting
