@@ -10,7 +10,7 @@ DevOps engineers, Leads
 ## Model for Software Delivery
 
 - Customer first
-- Added vslue
+- Added value
 - Done = Production
 
 ### Based on
@@ -20,17 +20,18 @@ DevOps engineers, Leads
 
 ### Perspectives 
 People | Process | Product
-Client - Software Delivery - Product
+
+Client --> Software Delivery -->Product  
 
 ### Topics
-- CI/CD / CD pipeline
+- CI/CD
 - Container
 - Container Platform
 - DTAP model
 - Version Management
 - Agile
 
-### Way of working
+### Way of Working
 * Continous Learning
 * Think big, act small (MVP model)
 * Agile   
@@ -39,13 +40,13 @@ Client - Software Delivery - Product
 
 - Introduction
 - Key take-aways
--The setting
+- The setting
 - CI/CD and Containers
 - Software Delivery model
-- Showcase
+- Showcase CI/CD
 - Conclusion
 
-Focus: deploy and containers
-Showcase - Design  
+Focus: CI/CD action deploy and containers
+Showcase = Design CI/CD 
 
 
