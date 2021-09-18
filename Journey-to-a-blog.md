@@ -42,7 +42,7 @@ Client - Software Delivery - Product
 As a blogreader I want to automate my software delivery process so I can have my product with a defined quality with push of button.  
 
 ## What to solve?
-- Decrease the time needed idea/ feature / bugfix to production --> automate with a CI/CD pipellne
+- Decrease the time needed from idea/ feature / bugfix to production --> automate with a CI/CD pipellne
 - Test the same software as production --> use of containers 
 
 ## Content  
