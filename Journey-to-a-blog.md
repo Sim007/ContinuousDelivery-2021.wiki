@@ -5,12 +5,13 @@ Present a way of working to deliver quality bespoke  software fast.
 
 ## For whom
 People in Software Delivery process with IT knowledge.
-DevOps engineers, Leads
+Leads, management, scrummasters, PO who want to know how
+DevOps engineers who want to the why and process
 
 ## Software Delivery model
 
 - Customer first
-- Added vslue
+- Added value
 - Done = Production
 
 ### Based on
@@ -36,6 +37,13 @@ Client - Software Delivery - Product
 * Agile   
 
 # Blog CI/CD and containers
+
+epic userstories:
+As blogreader I want to automate my software delivery process so I can have product with defined quality with push of button.
+
+What to solve?
+- Decrease the time idea / bugfix to production --> automation with a CI/CD pipellne
+- Test the same software as production --> use of containers 
 
 - Introduction
 - Key take-aways
