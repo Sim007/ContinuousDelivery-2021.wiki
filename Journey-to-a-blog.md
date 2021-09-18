@@ -4,9 +4,11 @@
 Present a way of working to deliver quality bespoke  software fast.
 
 ## For whom
+Why - what - How
+
 People in Software Delivery process with IT knowledge.
-Leads, management, scrummasters, PO who want to know how
-DevOps engineers who want to the why and process
+Leads, management, scrummasters, PO who want to know what and how
+DevOps engineers who want to know the what and why
 
 ## Software Delivery model
 
