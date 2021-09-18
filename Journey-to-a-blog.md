@@ -38,13 +38,14 @@ Client - Software Delivery - Product
 
 # Blog CI/CD and containers
 
-epic userstories:
-As blogreader I want to automate my software delivery process so I can have product with defined quality with push of button.
+## epic userstories:
+As a blogreader I want to automate my software delivery process so I can have product with defined quality with push of button.  
 
-What to solve?
+## What to solve?
 - Decrease the time idea / bugfix to production --> automation with a CI/CD pipellne
 - Test the same software as production --> use of containers 
 
+## Content  
 - Introduction
 - Key take-aways
 - The setting
