@@ -6,9 +6,9 @@ Present a way of working to deliver quality bespoke  software fast.
 ## For whom
 Why - what - How
 
-People in Software Delivery process with IT knowledge.
-Leads, management, scrummasters, PO who want to know what and how
-DevOps engineers who want to know the what and why
+* People in Software Delivery process with IT knowledge
+* Leads, management, scrummasters, PO (focus on: what and how)
+* DevOps engineers (focus: what and why)
 
 ## Software Delivery model
 
@@ -45,7 +45,12 @@ As a blogreader I want to automate my software delivery process so I can have my
 
 ## What to solve?
 - Decrease the time needed from idea/ feature / bugfix to production --> automate with a CI/CD pipellne
-- Test the same software as production --> use of containers 
+- Test the same software as production --> use of containers
+
+## Key take-aways
+- Consider using always CI/CD
+- Build your CI/CD-pipeline with the production environment as starting point
+- Using software containers simplifies your deployment automation and guarantees that your application environments are identical.
 
 ## Content  
 - Introduction
@@ -56,7 +61,7 @@ As a blogreader I want to automate my software delivery process so I can have my
 - Showcase
 - Conclusion
 
-Focus: deploy and containers
+Focus: deploy process and containers
 Showcase - Design  
 
 
