@@ -52,7 +52,7 @@ As a blogreader I want to automate my software delivery process so I can have my
 - Test the same software as production --> use of containers
 
 ## Key take-aways
-- Consider using always CI/CD
+- Consider using CI/CD always
 - Build your CI/CD-pipeline with the production environment as starting point
 - Using software containers simplifies your deployment automation and guarantees that your application environments are identical.
 
