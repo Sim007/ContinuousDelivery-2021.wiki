@@ -1,7 +1,9 @@
-# Agile Software Delivery - (the) way to go
+# Agile Software Delivery - (the) way to go?
 
-## Why this blog?
-Present a way of working to deliver quality bespoke  software fast.
+## Why this blog serie?
+Present a way of working to deliver quality bespoke software fast.
+### Epic userstory
+As a blogreader I want to automate my software delivery process so I can have my product with a defined quality with push of button.  
 
 ## For whom
 Why - what - How
@@ -22,8 +24,13 @@ Why - what - How
 - Speed 
 
 ### Perspectives 
-People | Process | Product
-Client - Software Delivery - Product
+People | Process | Product  
+Client | Software Delivery | Product
+
+### Way of working
+* Continous Learning
+* Think big, act small (MVP model)
+* Agile   
 
 ### Topics
 - CI/CD / CD pipeline
@@ -32,18 +39,15 @@ Client - Software Delivery - Product
 - DTAP model
 - Version Management
 - Agile
+- ..
 
-### Way of working
-* Continous Learning
-* Think big, act small (MVP model)
-* Agile   
 
-# Blog CI/CD and containers
+# Blog 1: CI/CD and containers
 
 ## Epic userstory
 As a blogreader I want to automate my software delivery process so I can have my product with a defined quality with push of button.  
 
-## What to solve?
+## What problems to solve?
 - Decrease the time needed from idea/ feature / bugfix to production --> automate with a CI/CD pipellne
 - Test the same software as production --> use of containers
 
