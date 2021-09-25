@@ -4,7 +4,7 @@
 Develop and operate  IT solution (software + infrastructure) for end users in specific domain.
 (maatwerk software)
 
-### Angels (Invalshoeken)
+### Perspectives (Invalshoeken)
 * People
 * Process
 * Product
@@ -25,7 +25,7 @@ Develop and operate  IT solution (software + infrastructure) for end users in sp
 * Details are important
 * Solution = software + infrastructure
 * Fast changing world
-* Software are not made for long term (>5 year)
+* Software are not made for long term (<5 year)
 * security by design
 
 ## Mindset
