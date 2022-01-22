@@ -6,12 +6,12 @@ Example:
 - easy test Johannes Sim on web page
 
 Short reads (chapters):
-overview
-building a container
-sharing a container
-running a container
-testing container and CI/CD
-testing container and python application
+1. overview
+1. building a container
+1. sharing a container
+1. running a container
+1. testing container and CI/CD
+1. testing container and python application
 
 
 
