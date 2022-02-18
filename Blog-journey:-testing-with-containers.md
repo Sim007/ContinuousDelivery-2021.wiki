@@ -1,6 +1,6 @@
 Excerise introduction:
 
-# Testing with containers
+# Why use containers with testing? Yes!! - titel?
 Always want to know how to use containers with testing?  
 Also want to re-use the same test many times at ease, read this blog.   
 
