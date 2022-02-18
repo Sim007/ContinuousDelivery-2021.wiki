@@ -39,7 +39,7 @@ Example:
 - GitHub
 - sources, actions
 - container with cypress
-- easy test Johannes Sim on web page
+- easy test text:Johannes Sim on webpage
 
 Short reads (chapters):
 1. overview
