@@ -15,6 +15,25 @@ I will cover how:
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Audience: IT professionals, testers, QA with some knowledge of computers
 Example:
 - GitHub
