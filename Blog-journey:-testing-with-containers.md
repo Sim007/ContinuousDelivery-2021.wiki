@@ -4,7 +4,7 @@ Excerise introduction:
 Always want to know how to use containers with testing?  
 Also want to re-use the same test many times at ease, read this blog.   
 
-In this blog I will present how you as testautomation professional can test your application with containers.  
+In this blog I will present how you as testautomation professional can test your application with test in a software container.  
 I will cover how:
 1. xx
 1. xx 
