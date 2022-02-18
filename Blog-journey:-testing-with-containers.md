@@ -4,7 +4,7 @@ Excerise introduction:
 Always want to know how to use containers with testing?  
 Also want to re-use the same test many times at ease, read this blog.   
 
-In this blog I will present how you as test professional can test your application with containers containers.  
+In this blog I will present how you as test professional can test your application with containers.  
 I will cover how:
 1. xx
 1. xx 
